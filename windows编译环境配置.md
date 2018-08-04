@@ -1,5 +1,6 @@
 ## 依赖
 
+- Windows 10 64 bit
 - Microsoft Visual Studio 2017
 - Qt Creator 4.7.0 Based on Qt 5.11.1 (MSVC 2015, 32 bit)
 - opencv (3.0.0 ~ 3.4.0) installed to `C:/opencv_3.0/`
