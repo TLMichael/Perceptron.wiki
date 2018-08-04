@@ -31,6 +31,3 @@
 
 ## TROUBLESHOOOTING
 
-### 缺失`pthreadVC2.dll`
-这个库的x64版本存在于`C:\Windows\System32\`，x86版本存在于`C:\Windows\SysWOW64\`。
-可以从网上下载，放到对应的目录。
