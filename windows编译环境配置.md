@@ -28,3 +28,9 @@
 - `C:\opencv_3.0\opencv\build\x64\vc14\bin\opencv_world340.dll`
 
 7. 打开`HardhatSystem.exe`。
+
+## TROUBLESHOOOTING
+
+### 缺失`pthreadVC2.dll`
+这个库的x64版本存在于`C:\Windows\System32\`，x86版本存在于`C:\Windows\SysWOW64\`。
+可以从网上下载，放到对应的目录。
