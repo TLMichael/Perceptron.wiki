@@ -17,7 +17,10 @@
 
 5. 从项目文件夹中找到编译出来的`HardhatSystem.exe`文件，拷贝到另一个全新文件夹下，用命令行进入该文件夹，输入：
 ```shell
-/d/Qt/5.11.1/msvc2017_64/bin/windeployqt.exe HardhatSystem.exe --qmldir /d/Qt/5.11.1/msvc2017_64/qml/ 
+/d/Qt/5.11.1/msvc2017_64/bin/windeployqt.exe --release \
+--no-translations \
+--qmldir /d/Qt/5.11.1/msvc2017_64/qml/ \
+HardhatSystem.exe
 ```
 其中的路径替换为本机Qt的安装路径。
 
